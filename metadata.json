@@ -1,0 +1,8 @@
+
+{
+  "name": "QuantVision AI",
+  "description": "A sophisticated AI-powered trading companion that analyzes technical charts to provide buy/sell signals and deep market insights using Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
